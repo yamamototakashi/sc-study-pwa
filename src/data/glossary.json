@@ -1,0 +1,22 @@
+[
+  { "id": "gl_001", "term": "CIA", "reading": "しーあいえー", "definition": "情報セキュリティの3要素：機密性(Confidentiality)、完全性(Integrity)、可用性(Availability)", "category": "基本概念" },
+  { "id": "gl_002", "term": "認証", "reading": "にんしょう", "definition": "エンティティが主張する身元を検証するプロセス", "category": "認証・認可" },
+  { "id": "gl_003", "term": "認可", "reading": "にんか", "definition": "認証されたエンティティに対して、リソースへのアクセス権限を付与するプロセス", "category": "認証・認可" },
+  { "id": "gl_004", "term": "暗号化", "reading": "あんごうか", "definition": "平文を暗号文に変換し、権限のない第三者が読めないようにする技術", "category": "暗号" },
+  { "id": "gl_005", "term": "ハッシュ関数", "reading": "はっしゅかんすう", "definition": "任意長のデータを固定長の値に変換する一方向性の関数", "category": "暗号" },
+  { "id": "gl_006", "term": "ファイアウォール", "reading": "ふぁいあうぉーる", "definition": "ネットワーク間の通信を制御し、不正なアクセスを遮断するセキュリティ装置", "category": "ネットワーク" },
+  { "id": "gl_007", "term": "IDS", "reading": "あいでぃーえす", "definition": "Intrusion Detection System。ネットワークやホストへの不正侵入を検知するシステム", "category": "ネットワーク" },
+  { "id": "gl_008", "term": "IPS", "reading": "あいぴーえす", "definition": "Intrusion Prevention System。不正侵入を検知し、自動的に遮断するシステム", "category": "ネットワーク" },
+  { "id": "gl_009", "term": "CSIRT", "reading": "しーさーと", "definition": "Computer Security Incident Response Team。セキュリティインシデントに対応する組織内チーム", "category": "組織" },
+  { "id": "gl_010", "term": "SOC", "reading": "そっく", "definition": "Security Operations Center。セキュリティ監視・分析を行う専門組織", "category": "組織" },
+  { "id": "gl_011", "term": "ISMS", "reading": "あいえすえむえす", "definition": "Information Security Management System。情報セキュリティマネジメントシステム。ISO27001に基づく", "category": "標準" },
+  { "id": "gl_012", "term": "脆弱性", "reading": "ぜいじゃくせい", "definition": "システムやソフトウェアに存在する、攻撃者が悪用可能なセキュリティ上の弱点", "category": "基本概念" },
+  { "id": "gl_013", "term": "リスク", "reading": "りすく", "definition": "脅威が脆弱性を悪用し、資産に損害を与える可能性とその影響度の組み合わせ", "category": "基本概念" },
+  { "id": "gl_014", "term": "マルウェア", "reading": "まるうぇあ", "definition": "悪意のあるソフトウェアの総称。ウイルス、ワーム、トロイの木馬、ランサムウェアなど", "category": "脅威" },
+  { "id": "gl_015", "term": "フィッシング", "reading": "ふぃっしんぐ", "definition": "正規のサービスを装って利用者の個人情報や認証情報を詐取する攻撃", "category": "脅威" },
+  { "id": "gl_016", "term": "ゼロトラスト", "reading": "ぜろとらすと", "definition": "ネットワークの内外を問わず、すべてのアクセスを信頼せず検証するセキュリティモデル", "category": "アーキテクチャ" },
+  { "id": "gl_017", "term": "PKI", "reading": "ぴーけーあい", "definition": "Public Key Infrastructure。公開鍵暗号基盤。電子証明書を用いた認証や暗号化の基盤", "category": "暗号" },
+  { "id": "gl_018", "term": "VPN", "reading": "ぶいぴーえぬ", "definition": "Virtual Private Network。公衆回線上に暗号化された仮想的な専用線を構築する技術", "category": "ネットワーク" },
+  { "id": "gl_019", "term": "WAF", "reading": "わふ", "definition": "Web Application Firewall。Webアプリケーションへの攻撃を検知・防御する専用ファイアウォール", "category": "ネットワーク" },
+  { "id": "gl_020", "term": "BCP", "reading": "びーしーぴー", "definition": "Business Continuity Plan。事業継続計画。災害やインシデント発生時に事業を継続するための計画", "category": "管理" }
+]

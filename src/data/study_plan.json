@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "weekly_targets": [
+    { "week": 1, "focus_domains": ["network_security", "web_security"], "am_questions_target": 30, "pm_cases_target": 3, "review_target": 10 },
+    { "week": 2, "focus_domains": ["auth", "cryptography"], "am_questions_target": 30, "pm_cases_target": 3, "review_target": 15 },
+    { "week": 3, "focus_domains": ["os_middleware", "malware", "vulnerability"], "am_questions_target": 30, "pm_cases_target": 4, "review_target": 20 },
+    { "week": 4, "focus_domains": ["secure_dev", "log_siem"], "am_questions_target": 30, "pm_cases_target": 4, "review_target": 25 },
+    { "week": 5, "focus_domains": ["incident", "risk"], "am_questions_target": 30, "pm_cases_target": 5, "review_target": 30 },
+    { "week": 6, "focus_domains": ["organization", "law_standard"], "am_questions_target": 30, "pm_cases_target": 4, "review_target": 30 },
+    { "week": 7, "focus_domains": ["cloud", "zero_trust", "outsourcing"], "am_questions_target": 30, "pm_cases_target": 5, "review_target": 35 },
+    { "week": 8, "focus_domains": ["bcp", "pm_comprehensive"], "am_questions_target": 25, "pm_cases_target": 8, "review_target": 40 }
+  ],
+  "milestones": [
+    { "id": "ms_1", "name": "基礎固め完了", "criteria": "全分野で最低1問正解", "reward": "基礎バッジ獲得" },
+    { "id": "ms_2", "name": "午前安定", "criteria": "午前問題の正答率70%以上", "reward": "午前マスターバッジ" },
+    { "id": "ms_3", "name": "午後挑戦開始", "criteria": "午後ケース20件完了", "reward": "ケース分析バッジ" },
+    { "id": "ms_4", "name": "弱点克服", "criteria": "苦手分野の正答率60%以上に改善", "reward": "克服バッジ" },
+    { "id": "ms_5", "name": "試験準備完了", "criteria": "全分野マスタリー「定着」以上", "reward": "準備完了バッジ" }
+  ]
+}

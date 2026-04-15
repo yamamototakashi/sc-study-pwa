@@ -1,0 +1,35 @@
+{
+  "exam_id": "sc",
+  "exam_name": "情報処理安全確保支援士試験",
+  "exam_name_en": "Registered Information Security Specialist Examination",
+  "organizer": "独立行政法人 情報処理推進機構（IPA）",
+  "official_url": "https://www.ipa.go.jp/shiken/",
+  "sections": [
+    {
+      "id": "am1",
+      "name": "午前I",
+      "description": "共通知識（応用情報レベル）",
+      "duration_minutes": 50,
+      "question_count": 30,
+      "passing_criteria": "60%以上"
+    },
+    {
+      "id": "am2",
+      "name": "午前II",
+      "description": "専門知識（セキュリティ中心）",
+      "duration_minutes": 40,
+      "question_count": 25,
+      "passing_criteria": "60%以上"
+    },
+    {
+      "id": "pm",
+      "name": "午後",
+      "description": "長文事例問題（記述式を含む）",
+      "duration_minutes": 150,
+      "question_count": 4,
+      "passing_criteria": "60%以上"
+    }
+  ],
+  "disclaimer": "本アプリは個人学習を支援するためのツールです。試験制度・出題範囲の最新情報は、必ずIPAの公式サイトでご確認ください。本アプリの利用により合格を保証するものではありません。",
+  "last_updated": "2025-01-01"
+}
